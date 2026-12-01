@@ -1,7 +1,8 @@
 # Tonale school: multimessenger cosmology
 
-Working-group material for the lectures *Cosmological probes of the dark sector* (V. Poulin).
+Slides and working-group material for the lectures *Cosmological probes of the dark sector* (V. Poulin).
 
+- `lectures/`: the slides, `lecture1.pdf` (dark matter through cosmological eyes) and `lecture2.pdf` (pressure and drag: non-cold and interacting dark matter).
 - `working_groups.pdf`: the exercise sheet, one part per lecture (Discuss, Estimate and Notebook items).
 - `notebooks/`: the three notebooks used by the sheet, with their precomputed tables in `notebooks/data/`.
   - `NB1_dark_matter_models.ipynb`: dark matter in the CMB and in P(k); warm, ultralight and decaying dark matter.
